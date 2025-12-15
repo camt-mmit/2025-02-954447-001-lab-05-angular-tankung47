@@ -1,0 +1,32 @@
+.friend-table {
+
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 600px;
+}
+
+.friend-table th,
+.friend-table td {
+  border: 1px solid #333;
+  padding: 15px 15px;
+  text-align: left;
+}
+
+.friend-table th {
+  background-color: rgb(255, 0, 0);
+  color: white;
+}
+
+.friend-table a {
+  padding: 8px 16px;
+  color: rgb(255, 0, 0);
+  text-decoration: none;
+  border: 2px solid rgb(255, 0, 0);
+  border-radius: 40px;
+  font-size: 16px;
+  margin-right: 10px;
+}
+
+.friend-table a:hover {
+  background-color: #e6e6e6;
+}

@@ -1,0 +1,43 @@
+<h2>Friends</h2>
+<h3>friends list</h3>
+<table 
+class="friend-table">
+  <thead>
+    <tr>
+     
+      <th>Name</th>
+        <th>Ser Name</th>
+        <th>Nick Name</th>
+      <th>GitHub Pages</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr >
+     
+      <td>{{ f1.name }}</td>
+            <td>{{ f1.sername }}</td>
+        <td>{{ f1.nickname }}</td>
+      <td>
+        <a [href]="f1.link1">
+        <b>lab02</b>  </a>
+                <a [href]="f1.link2">
+        <b>lab04</b>  </a>
+      </td>
+    </tr>
+    <tr >
+     
+      <td>{{ f2.name }}</td>
+            <td>{{ f2.sername }}</td>
+        <td>{{ f2.nickname }}</td>
+      <td>
+                <a [href]="f2.link1">
+          <b>lab02</b>
+        </a>
+        <a [href]="f2.link2" >
+          <b>Lab04</b>
+        </a>
+      </td>
+    </tr>
+  </tbody>
+</table>

@@ -1,0 +1,27 @@
+<h1>Lab 05 - Introduction to Angular</h1>
+
+<nav class="top-nav">
+  <a
+    routerLink="/hello-world"
+    routerLinkActive="active"
+    [routerLinkActiveOptions]="{ exact: true }"
+  >
+    Hello World
+  </a>
+
+  <a routerLink="/profile" routerLinkActive="active">
+    Profile
+  </a>
+
+  <a routerLink="/friend" routerLinkActive="active">
+    Friend
+  </a>
+
+  <a routerLink="/status" routerLinkActive="active">
+    Status
+  </a>
+</nav>
+
+<hr />
+
+<router-outlet></router-outlet>
